@@ -4,7 +4,7 @@ package main
 import (
 	"fmt"
 
-	testpkg "github.com/safedep/go-test-package"
+	"github.com/safedep/go-test-package/testpkg"
 )
 
 func main() {

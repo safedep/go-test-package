@@ -9,7 +9,13 @@ go get github.com/safedep/go-test-package
 ```
 
 ```bash
-go install github.com/safedep/go-test-package/cmd/go-test-package@latest
+go install github.com/safedep/go-test-package@latest
+```
+
+# Import
+
+```go
+import "github.com/safedep/go-test-package/testpkg"
 ```
 
 # Publish
