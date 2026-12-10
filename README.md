@@ -1,32 +1,23 @@
 # go-test-package
 
-Go test package for SafeDep tools testing and verification.
+This package is for testing Go module proxy APIs.
 
-This module is harmless. It has one package with one constant and no dependencies.
-SafeDep marks selected versions of this module as malware in its database, so that
-tools such as [PMG](https://github.com/safedep/pmg) can test a block on a Go module.
-
-## Usage
+# Install
 
 ```bash
-go get github.com/safedep/go-test-package@<version>
+go get github.com/safedep/go-test-package
 ```
-
-```go
-import testpkg "github.com/safedep/go-test-package"
-```
-
-The module also has a program that prints the package name.
 
 ```bash
-go install github.com/safedep/go-test-package/cmd/go-test-package@<version>
-go run github.com/safedep/go-test-package/cmd/go-test-package@<version>
+go install github.com/safedep/go-test-package/cmd/go-test-package@latest
 ```
 
-`go install` needs the `cmd/go-test-package` path. The module root is a library package.
+# Publish
 
-## Versions
+Create and push a git tag to GitHub.
 
-A published version is permanent. The Go module proxy and the Go checksum database
-keep each version. Do not move or delete a tag. To change the content, publish a new
-version.
+```bash
+git tag v0.1.0 && git push origin v0.1.0
+```
+
+The Go module proxy keeps each version. Do not move or delete a tag.
